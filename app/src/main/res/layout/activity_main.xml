@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CityWalk 🚶"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="1. Chargement du parcours"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Prêt"/>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:max="100"/>
+
+        <Button
+            android:id="@+id/btnBlocking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Charger (bloquant ❌)"
+            android:backgroundTint="#BF71CA"
+            />
+
+        <Button
+            android:id="@+id/btnThread"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Charger avec Thread"
+            android:backgroundTint="#BF71CA"/>
+
+        <Button
+            android:id="@+id/btnCoroutine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Charger avec Coroutine"
+            android:backgroundTint="#BF71CA"/>
+
+        <Button
+            android:id="@+id/btnCancel"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Annuler"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:backgroundTint="#BF71CA"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvCounter"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Clics : 0"/>
+
+            <Button
+                android:id="@+id/btnCounter"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="L'écran répond ?"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
